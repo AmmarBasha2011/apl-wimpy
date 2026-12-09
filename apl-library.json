@@ -1,20 +1,20 @@
 {
-  "name": "wimpy",
-  "package": "wimpy",
-  "version": "1.0.0",
-  "title": "مكتبة wimpy — مكتبة wimpy للغة APL للغة APL",
-  "description": "مكتبة wimpy للغة APL. كلمات عربية للغة APL تلف حزمة wimpy.",
-  "entry": "wimpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wimpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wimpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wimpy"
+ "name": "wimpy",
+ "package": "wimpy",
+ "version": "1.0.0",
+ "title": "مكتبة wimpy للغة APL",
+ "description": "مكتبة wimpy للغة APL. كلمات عربية للغة APL تلف حزمة wimpy.",
+ "entry": "wimpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wimpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wimpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wimpy"
 }
