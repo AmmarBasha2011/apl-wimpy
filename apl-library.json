@@ -3,7 +3,7 @@
  "package": "wimpy",
  "version": "1.0.0",
  "title": "مكتبة wimpy للغة APL",
- "description": "مكتبة wimpy للغة APL. كلمات عربية للغة APL تلف حزمة wimpy.",
+ "description": "أدوات مساعدة للمقاطع والقوائم بأسماء عربية: التقطيع والبادئات.",
  "entry": "wimpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
